@@ -1,0 +1,21 @@
+product_id,product_name,category
+P001,Laptop,Electronics
+P002,Smartphone,Electronics
+P003,Headphones,Electronics
+P004,Shoes,Fashion
+P005,Backpack,Accessories
+P006,Watch,Accessories
+P007,Keyboard,Electronics
+P008,Mouse,Electronics
+P009,Monitor,Electronics
+P010,Tablet,Electronics
+P011,Power Bank,Electronics
+P012,T-shirt,Fashion
+P013,Jeans,Fashion
+P014,Jacket,Fashion
+P015,Water Bottle,Accessories
+P016,Speaker,Electronics
+P017,Camera,Electronics
+P018,Printer,Electronics
+P019,Gaming Console,Electronics
+P020,Router,Electronics
